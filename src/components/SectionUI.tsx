@@ -2,8 +2,7 @@ import type { ReactNode } from "react";
 import { ArrowRight, Download } from "lucide-react";
 import { useDemoModal } from "../context/DemoModalContext";
 
-export const BROCHURE_URL =
-  "https://drive.google.com/uc?export=download&id=1zEtS5cVKJR3_LIRSNgkROdpPxnV9eMjp";
+export const BROCHURE_URL = "/brochure/Insight-CareConnect-Brochure.pdf";
 
 export function SectionPill({
   children,
@@ -102,8 +101,7 @@ export function BrochureButton({
   return (
     <a
       href={BROCHURE_URL}
-      target="_blank"
-      rel="noopener noreferrer"
+      download="Insight-CareConnect-Brochure.pdf"
       className={`group inline-flex items-center justify-center gap-2 font-space-grotesk transition active:scale-95 ${styles} ${className}`}
     >
       <Download

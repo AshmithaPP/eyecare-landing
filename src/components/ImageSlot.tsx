@@ -47,7 +47,9 @@ export default function ImageSlot({
           loading="lazy"
           onError={() => setFailed(true)}
           className={`h-full w-full ${
-            fit === "contain" ? "object-contain bg-white" : "object-cover object-top"
+            fit === "contain"
+              ? `object-contain ${isDark ? "bg-transparent" : "bg-white"}`
+              : "object-cover object-top"
           }`}
         />
       ) : (

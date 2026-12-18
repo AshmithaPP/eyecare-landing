@@ -1,5 +1,4 @@
 import { Check, PhoneCall, Sparkles } from "lucide-react";
-import ImageSlot from "../ImageSlot";
 import { MEDIA_SLOTS } from "../../config/media";
 import { BrochureButton, PrimaryCta, SecondaryCta, SectionPill } from "../SectionUI";
 
@@ -71,21 +70,13 @@ export default function HeroSection() {
             </div>
           </div>
 
-          {/* Right Hero Image Slot */}
+          {/* Right Hero Raw Image (No background box/card) */}
           <div className="w-full">
-            <div className="rounded-[22px] bg-gradient-to-br from-[#FF6E28]/50 via-[#FF6E28]/15 to-white/10 p-[1.5px] shadow-[0_24px_70px_rgba(0,0,0,0.5),0_0_40px_rgba(255,110,40,0.14)]">
-              <div className="rounded-[20.5px] bg-white p-2 sm:p-3">
-                <ImageSlot
-                  src={MEDIA_SLOTS.hero.src}
-                  alt={MEDIA_SLOTS.hero.alt}
-                  label={MEDIA_SLOTS.hero.label}
-                  theme="light"
-                  aspectClass="aspect-[3/2]"
-                  fit="contain"
-                  className="border-0 bg-white"
-                />
-              </div>
-            </div>
+            <img
+              src={MEDIA_SLOTS.hero.src}
+              alt={MEDIA_SLOTS.hero.alt}
+              className="w-full h-auto object-contain drop-shadow-[0_24px_48px_rgba(0,0,0,0.65)]"
+            />
           </div>
         </div>
       </div>
